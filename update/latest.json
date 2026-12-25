@@ -1,0 +1,14 @@
+{
+ "version": "1.3.1",
+ "notes": "- 채팅에 ㅋㅋㅋ가 많이 올라온 구간만 추천해요\n- 한 사람이 도배한 ㅋㅋㅋ는 거의 치지 않아요\n- 추천 이유(ㅋㅋㅋ 채팅 수와 사람 수)가 보여요",
+ "files": {
+  "shorts-picker-darwin-arm64": {
+   "sha256": "e50fbf33778e8dafd60b3bbdf4ddce59c3c27a8caed909e27d0dffe538d71794",
+   "size": 10503346
+  },
+  "shorts-picker-windows-amd64.exe": {
+   "sha256": "2458cb80a90b309713e5c79587abd0c943331414adc1030257acb4082af18586",
+   "size": 11225088
+  }
+ }
+}

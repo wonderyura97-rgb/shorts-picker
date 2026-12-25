@@ -1,14 +1,14 @@
 {
- "version": "1.4.1",
- "notes": "- 합방 싱크를 더 잘 맞춰요. 구간마다 다시 맞춰서 시간이 지나도 어긋나지 않아요\n- 자동 편집이 말하는 사람을 더 잘 찾아요",
+ "version": "1.6.1",
+ "notes": "- 유튜브 쇼츠 링크를 넣으면 AI가 보고 비슷한 느낌으로 편집해요\n- 뮤비 + 얼굴 + 동그라미 틀이 생겼어요. 동그라미는 끌어서 옮겨요\n- 편집 바에서 컷을 자르고 자막 길이를 끌어서 바꿔요\n- 여러 명 얼굴을 한꺼번에 크게 할 수 있어요\n- Gemini 키 넣는 방법을 자세히 적었고, 맞는 키인지 바로 확인해요",
  "files": {
   "shorts-picker-darwin-arm64": {
-   "sha256": "35e47d91bfb936ce475fbf003e24568cda7d24367aaaa9bd2a7aba379ec0f142",
-   "size": 23798498
+   "sha256": "bce1aa607729b73cc9969de5bc70c0ff30265d6724256f5ec99f85335a9eb653",
+   "size": 24001474
   },
   "shorts-picker-windows-amd64.exe": {
-   "sha256": "0987622705fefa0cf7bb032be2cddbbc7b6a49cde09639d5435e03075ccc96e5",
-   "size": 24446464
+   "sha256": "5ad964615520744158e47cebd0a521edf749b75fce0fed3004f00c4663d757de",
+   "size": 24638976
   }
  }
 }

@@ -290,7 +290,7 @@ dialog.ask{border-radius:22px;box-shadow:inset 0 2px 0 #fff,0 7px 0 #b7a6dc,0 30
 </style></head><body>
 <script id="app">
 (()=>{'use strict';
-const VERSION='1.5.0';
+const VERSION='1.5.1';
 const enc8=new TextEncoder(),dec8=new TextDecoder();
 const PROGRAM=/Electron/.test(navigator.userAgent);
 const $=(s,r=document)=>r.querySelector(s), KEY='nancho-bingo-v1', APP='nancho-bingo';
@@ -493,7 +493,7 @@ async function air(tv){
 /* ═════ 같이 하기: 연결 =====
    공개 중계 서버(MQTT) 여러 곳에 동시에 붙어서 하나가 멈춰도 이어져요.
    내용은 방 코드로 만든 열쇠로 암호화하고, 서버에는 저장하지 않아요. */
-const SERVERS=window.BINGO_SERVERS||['wss://broker.emqx.io:8084/mqtt','wss://broker.hivemq.com:8884/mqtt','wss://test.mosquitto.org:8081/mqtt'];
+const SERVERS=window.BINGO_SERVERS||['wss://mqtt.eclipseprojects.io/mqtt','wss://broker.emqx.io:8084/mqtt','wss://broker.hivemq.com:8884/mqtt','wss://test.mosquitto.org:8081/mqtt'];
 class Relay{
  constructor(url,topic,on){Object.assign(this,{url,topic,on,up:false,wait:1000,dead:false,buf:new Uint8Array(0)});this.open()}
  open(){if(this.dead)return;let w;try{w=this.ws=new WebSocket(this.url,'mqtt')}catch{return this.retry()}
